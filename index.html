@@ -26,6 +26,11 @@
   a.btn{display:inline-block;background:#2f6f8f;color:#fff;text-decoration:none;border-radius:999px;padding:10px 20px;font-weight:700;margin:6px 6px 0 0}
   a.btn.sub{background:#fff;color:#255a75;border:1px solid #b9cfd9}
   ul{padding-left:1.2em}
+  figure{margin:18px 0}
+  figure img{width:100%;border-radius:14px;display:block}
+  figcaption{color:#8a8578;font-size:13px;text-align:center;margin-top:6px}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
   footer{text-align:center;color:#8a8578;font-size:13px;padding:0 18px 40px}
 </style>
 </head>
@@ -40,6 +45,7 @@
     <span class="badge">AI × IoT　職業訓練チーム開発</span>
     <h2>スマート服薬支援システム「PiLLBOX」</h2>
     <p>高齢者の飲み忘れを、離れて暮らす家族と訪問介護士がそっと見守れるようにするAI+IoT装置です。AIカメラで薬箱の中身を判定し、判定結果に応じてESP32へ音声お知らせを指示、クラウド経由で家族へ通知するまでの流れを、Raspberry Pi側のPythonコード開発として担当しました。</p>
+    <figure><img src="./images/pillbox.jpg" alt="PiLLBOXの試作機と動作ログ"><figcaption>実機の様子。右側が試作機、中央はRaspberry Pi側の動作ログ</figcaption></figure>
     <div class="stats">
       <div class="stat"><b>2区画</b>朝・夕の薬箱を同時にAI判定し、4パターンを見分けます</div>
       <div class="stat"><b>2,000枚</b>薬箱の画像を撮影・加工し、転移学習でオリジナルのAI判定モデルを自作</div>
@@ -70,6 +76,7 @@
     <h2>その他の制作・学習</h2>
     <h3>ローカル環境でのAI画像生成</h3>
     <p>自分のPCにStable Diffusionを導入し、1年以上にわたって画像生成を行ってきた個人プロジェクト。手持ちのGPU（GTX1070）という制約の中で環境を構築し、プロンプト設計を独学で身につけました。</p>
+    <div class="gallery"><img src="./images/sd1.jpg" alt="Stable Diffusion生成例1"><img src="./images/sd2.jpg" alt="Stable Diffusion生成例2"><img src="./images/sd3.jpg" alt="Stable Diffusion生成例3"></div>
     <h3>ローカルLLMのAIデスクトップパートナー</h3>
     <p>ローカル環境でLLM（Ollama）を動かし、オリジナルキャラクターと会話できるチャットクライアントをC++で開発中。性格設定や感情タグの仕組みが動いています。</p>
     <h3>山梨お出かけガイド</h3>
