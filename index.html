@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="上野大輔のポートフォリオ。スマート服薬支援システムPiLLBOX、IoT銅鑼、山梨お出かけガイドなどの制作物まとめ。">
+<title>上野大輔 ポートフォリオ</title>
+<style>
+  *{box-sizing:border-box}
+  body{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;margin:0;color:#24303a;background:#f7f5ef;line-height:1.75}
+  header{background:linear-gradient(135deg,#173a4d,#2f6f8f);color:#fff;padding:56px 20px 44px;text-align:center}
+  header .kicker{letter-spacing:.25em;font-size:12px;opacity:.85}
+  header h1{margin:10px 0 6px;font-size:clamp(28px,7vw,44px)}
+  header p{margin:0 auto;max-width:640px;opacity:.95}
+  main{max-width:860px;margin:0 auto;padding:28px 18px 56px}
+  section{background:#fff;border:1px solid #e4ded0;border-radius:18px;padding:26px 24px;margin-bottom:22px;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+  h2{margin:0 0 6px;font-size:24px}
+  h3{margin:22px 0 6px;font-size:18px}
+  .badge{display:inline-block;background:#e8f3f6;color:#255a75;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700;margin-bottom:10px}
+  .stats{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
+  .stat{flex:1 1 160px;background:#f7f5ef;border-radius:14px;padding:16px;text-align:center}
+  .stat b{display:block;font-size:28px;color:#255a75}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:18px 0;font-weight:700}
+  .flow span{background:#eef4f6;border-radius:10px;padding:8px 12px}
+  .flow i{color:#b08a3e;font-style:normal}
+  a.btn{display:inline-block;background:#2f6f8f;color:#fff;text-decoration:none;border-radius:999px;padding:10px 20px;font-weight:700;margin:6px 6px 0 0}
+  a.btn.sub{background:#fff;color:#255a75;border:1px solid #b9cfd9}
+  ul{padding-left:1.2em}
+  footer{text-align:center;color:#8a8578;font-size:13px;padding:0 18px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">ENGINEERING PORTFOLIO</div>
+  <h1>上野大輔</h1>
+  <p>製造管理の経験からITへ。Python、Raspberry Pi、ESP32を使ったものづくりをしています。</p>
+</header>
+<main>
+  <section>
+    <span class="badge">AI × IoT　職業訓練チーム開発</span>
+    <h2>スマート服薬支援システム「PiLLBOX」</h2>
+    <p>高齢者の飲み忘れを、離れて暮らす家族と訪問介護士がそっと見守れるようにするAI+IoT装置です。AIカメラで薬箱の中身を判定し、判定結果に応じてESP32へ音声お知らせを指示、クラウド経由で家族へ通知するまでの流れを、Raspberry Pi側のPythonコード開発として担当しました。</p>
+    <div class="stats">
+      <div class="stat"><b>2区画</b>朝・夕の薬箱を同時にAI判定し、4パターンを見分けます</div>
+      <div class="stat"><b>2,000枚</b>薬箱の画像を撮影・加工し、転移学習でオリジナルのAI判定モデルを自作</div>
+      <div class="stat"><b>Python</b>Raspberry Pi側のコード開発を担当</div>
+    </div>
+    <div class="flow"><span>薬箱（2区画）</span><i>→</i><span>Raspberry Pi + AIカメラ</span><i>→</i><span>ESP32 音声お知らせ</span><i>→</i><span>家族へ通知</span></div>
+    <h3>工夫した点</h3>
+    <ul>
+      <li>「時間の告知」とAI判定を分離し、お知らせが遅れる体感を減らす設計</li>
+      <li>補充忘れの翌朝リカバリーなど、実運用を考えた流れの設計</li>
+      <li>誤判定を考慮した2段階確認の仕組み</li>
+      <li>発表・実機確認用のデモモード</li>
+    </ul>
+    <a class="btn" href="https://github.com/DaisukeUeno626/Project_PillBOX">Project_PillBOXを見る</a>
+    <a class="btn sub" href="./ポートフォリオ.pdf">PDF版を見る</a>
+  </section>
+
+  <section>
+    <span class="badge">IoT / イベント</span>
+    <h2>iotdora（IoT銅鑼）</h2>
+    <p>山梨県ITコミュニティイベント「テック無尽2026」で、LTの時間測定に使用した銅鑼タイマーです。スマホから時間を設定し、NASとMQTTを経由してESP32のサーボを動かし、銅鑼を鳴らします。</p>
+    <a class="btn" href="https://daisukeueno626.github.io/iotdora-demo/">銅鑼タイマー Webデモを触る</a>
+    <a class="btn sub" href="https://github.com/skmt0331/iotdora">元プロジェクト</a>
+  </section>
+
+  <section>
+    <span class="badge">個人開発</span>
+    <h2>その他の制作・学習</h2>
+    <h3>ローカル環境でのAI画像生成</h3>
+    <p>自分のPCにStable Diffusionを導入し、1年以上にわたって画像生成を行ってきた個人プロジェクト。手持ちのGPU（GTX1070）という制約の中で環境を構築し、プロンプト設計を独学で身につけました。</p>
+    <h3>ローカルLLMのAIデスクトップパートナー</h3>
+    <p>ローカル環境でLLM（Ollama）を動かし、オリジナルキャラクターと会話できるチャットクライアントをC++で開発中。性格設定や感情タグの仕組みが動いています。</p>
+    <h3>山梨お出かけガイド</h3>
+    <p>山梨県内のおすすめスポットをまとめたWebページ。食べ物屋、ラーメン屋、絶景、桜、神社仏閣のカテゴリに分けています。</p>
+    <a class="btn" href="https://daisukeueno626.github.io/awesome/">山梨お出かけガイドを見る</a>
+  </section>
+
+  <section>
+    <h2>できること</h2>
+    <ul>
+      <li>Pythonでのコード開発</li>
+      <li>Raspberry Pi / ESP32を使ったIoT制作</li>
+      <li>製造現場での管理・改善（約30人のマネジメント経験）</li>
+      <li>文章作成・資料作成</li>
+    </ul>
+  </section>
+</main>
+<footer>上野大輔 ポートフォリオ</footer>
+</body>
+</html>
