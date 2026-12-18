@@ -20,7 +20,7 @@
 山梨県ITコミュニティイベント「テック無尽2026」で、LTの時間測定に使用した銅鑼タイマーです。スマホから時間を設定し、NASとMQTTを経由してESP32のサーボを動かし、銅鑼を鳴らします。
 
 - [skmt0331/iotdora](https://github.com/skmt0331/iotdora)
-- [銅鑼タイマー Webデモ](https://github.com/DaisukeUeno626/iotdora-demo)（ブラウザで触れます）
+- [銅鑼タイマー Webデモ](https://daisukeueno626.github.io/iotdora-demo/)（ブラウザで触れます）
 
 ### 山梨お出かけガイド
 
