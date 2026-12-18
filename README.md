@@ -4,6 +4,7 @@
 
 ## ポートフォリオ
 
+- [ポートフォリオ（Web版）](https://daisukeueno626.github.io/portfolio/)
 - [ポートフォリオPDF](./ポートフォリオ.pdf)
   - AI × IoT「PiLLBOX」の開発内容をまとめた資料です。
 
